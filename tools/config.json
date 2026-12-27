@@ -1,0 +1,33 @@
+{
+ "n": 4809,
+ "name": "Creative Sewing Curator",
+ "function": "creative sewing curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#bdb2ff",
+ "layout": "fitting",
+ "port": 48090,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (sewing projects)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 88 q32 -58 64 -58 M28 88 l-6 12 M92 30 l8 -12\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"30\" r=\"6\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"5\"/><path d=\"M40 78 q10 -8 20 -4 M58 62 q10 -8 20 -4\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"4\"/></svg>"
+}
