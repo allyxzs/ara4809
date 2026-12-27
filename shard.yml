@@ -1,0 +1,10 @@
+name: ara4809
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Creative Sewing Curator — creative sewing curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4809, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4809:
+    main: src/main.cr
